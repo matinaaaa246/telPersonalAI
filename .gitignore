@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets & Telegram session files (NEVER commit these!)
+.env
+*.session
+*.session-journal
+data/
+logs/
